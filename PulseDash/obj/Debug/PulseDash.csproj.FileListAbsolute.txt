@@ -1,0 +1,4 @@
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\PulseDash\bin\Debug\PulseDash.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\PulseDash\bin\Debug\PulseDash.pdb
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\PulseDash\obj\Debug\PulseDash.exe
+C:\Users\Aldair\Documents\Visual Studio 2012\Projects\PulseDash\obj\Debug\PulseDash.pdb

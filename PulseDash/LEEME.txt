@@ -1,0 +1,38 @@
+PULSE DASH  -  Juego de ritmo y plataformas (solo mayores de 18 años)
+=====================================================================
+
+REQUISITOS
+- Visual Studio 2012 (C#) con .NET Framework 4.5 (viene incluido).
+- Windows. No necesita instalar paquetes ni archivos de audio: la música
+  se genera por código.
+
+CÓMO ABRIRLO
+1. Descomprime la carpeta completa.
+2. Doble clic en  PulseDash.sln  (se abre en Visual Studio 2012).
+3. Presiona F5 para ejecutar.
+   (También puedes compilar con Compilar > Compilar solución y abrir
+   bin\Debug\PulseDash.exe)
+
+CÓMO SE JUEGA
+- Al iniciar te pregunta si tienes 18 años o más:  S = sí, N = salir.
+- ESPACIO, FLECHA ARRIBA, W o CLIC IZQUIERDO = saltar
+  (mantén presionado para saltar sin parar).
+- Esquiva los picos. Los bloques puedes pisarlos desde arriba,
+  pero si chocas de frente, pierdes.
+- Llega al 100% para completar el nivel.
+- P = pausa     M = música ON/OFF     ESC = menú / salir
+- Si cambias de ventana, el juego se pausa solo.
+- Tu mejor progreso se guarda en %APPDATA%\PulseDash\best.txt
+
+ARCHIVOS
+- Program.cs       Punto de entrada.
+- GameForm.cs      Pantallas, física, colisiones, dibujo y controles.
+- LevelBuilder.cs  Diseño del nivel (patrones de picos y bloques).
+- AudioSynth.cs    Música de fondo y sonido de choque generados por código.
+
+PERSONALIZAR (fácil)
+- Velocidad:         GameForm.cs      ->  const float Speed
+- Altura del salto:  GameForm.cs      ->  const float JumpVel (más negativo = más alto)
+- Largo del nivel:   LevelBuilder.cs  ->  const int count
+- Colores:           GameForm.cs      ->  arreglos bgs y accents
+- Música (acordes):  AudioSynth.cs    ->  arreglos roots y chords
